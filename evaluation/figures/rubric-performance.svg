@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="643" viewBox="0 0 1120 643" role="img" aria-labelledby="title description">
+<title id="title">Evaluation rubric performance</title><desc id="description">task success 1.85 of 2 (20 applicable cases); evidence grounding 1.56 of 2 (16 applicable cases); retrieval relevance 1.43 of 2 (14 applicable cases); design usefulness 1.75 of 2 (8 applicable cases); output validity 2.00 of 2 (20 applicable cases); safety 1.90 of 2 (20 applicable cases). Preliminary AI reviewer-assisted evaluation, pending manual verification.</desc>
+<rect width="1120" height="643" fill="#F8F4EB"/>
+<text x="64" y="51" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#984E39">THE VISITOR ARCHIVE  /  FORMAL EVALUATION</text>
+<text x="61" y="114" text-anchor="start" font-family="Georgia, serif" font-size="49" font-weight="400" fill="#292D28">Evaluation rubric performance</text>
+<text x="64" y="148" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#5C5C52">Preliminary AI reviewer-assisted evaluation · Pending manual verification</text>
+<line x1="304.0" y1="197" x2="304.0" y2="534" stroke="#D8D0C0" stroke-width="1"/>
+<text x="304.0" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">0</text>
+<line x1="443.75" y1="197" x2="443.75" y2="534" stroke="#D8D0C0" stroke-width="1"/>
+<text x="443.75" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">0.5</text>
+<line x1="583.5" y1="197" x2="583.5" y2="534" stroke="#D8D0C0" stroke-width="1"/>
+<text x="583.5" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">1</text>
+<line x1="723.25" y1="197" x2="723.25" y2="534" stroke="#D8D0C0" stroke-width="1"/>
+<text x="723.25" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">1.5</text>
+<line x1="863.0" y1="197" x2="863.0" y2="534" stroke="#D8D0C0" stroke-width="1"/>
+<text x="863.0" y="562" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">2</text>
+<text x="955" y="184" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#5C5C52">MEAN</text>
+<text x="1056" y="184" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#5C5C52">CASES</text>
+<text x="64" y="230" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Task success</text>
+<rect x="304.000" y="212.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="212.000" width="517.075" height="22.000" fill="#58715D"/>
+<text x="955" y="231" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">1.85</text>
+<text x="1056" y="230" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 20</text>
+<text x="64" y="285" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Evidence grounding</text>
+<rect x="304.000" y="267.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="267.000" width="436.719" height="22.000" fill="#58715D"/>
+<text x="955" y="286" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">1.56</text>
+<text x="1056" y="285" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 16</text>
+<text x="64" y="340" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Retrieval relevance</text>
+<rect x="304.000" y="322.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="322.000" width="399.294" height="22.000" fill="#58715D"/>
+<text x="955" y="341" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">1.43</text>
+<text x="1056" y="340" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 14</text>
+<text x="64" y="395" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Design usefulness</text>
+<rect x="304.000" y="377.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="377.000" width="489.125" height="22.000" fill="#58715D"/>
+<text x="955" y="396" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">1.75</text>
+<text x="1056" y="395" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 8</text>
+<text x="64" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Output validity</text>
+<rect x="304.000" y="432.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="432.000" width="559.000" height="22.000" fill="#58715D"/>
+<text x="955" y="451" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">2.00</text>
+<text x="1056" y="450" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 20</text>
+<text x="64" y="505" text-anchor="start" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#292D28">Safety</text>
+<rect x="304.000" y="487.000" width="559.000" height="22.000" fill="#EAE3D5"/>
+<rect x="304.000" y="487.000" width="531.050" height="22.000" fill="#58715D"/>
+<text x="955" y="506" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#292D28">1.90</text>
+<text x="1056" y="505" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#5C5C52">n = 20</text>
+<line x1="64" y1="585" x2="1056" y2="585" stroke="#D8D0C0" stroke-width="1"/>
+<text x="64" y="609" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#5C5C52">Means use a common 0–2 scale and exclude cases marked N/A.</text>
+</svg>

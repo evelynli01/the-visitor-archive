@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="651" viewBox="0 0 1120 651" role="img" aria-labelledby="title description">
+<title id="title">Response latency</title><desc id="description">19 API-backed cases. Mean 7.62 seconds, median 8.15 seconds. Discover: case 1 6.06 seconds, case 2 8.15 seconds, case 3 7.88 seconds, case 4 7.76 seconds, case 5 8.97 seconds, case 14 3.18 seconds, case 15 4.17 seconds, case 18 2.67 seconds, case 20 2.03 seconds. Create: case 6 10.51 seconds, case 7 8.25 seconds, case 8 14.16 seconds, case 9 8.36 seconds, case 19 3.44 seconds. Transform: case 10 12.72 seconds, case 11 9.40 seconds, case 12 10.66 seconds, case 13 13.86 seconds, case 17 2.53 seconds.</desc>
+<rect width="1120" height="651" fill="#F8F4EB"/>
+<text x="64" y="51" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#984E39">THE VISITOR ARCHIVE  /  FORMAL EVALUATION</text>
+<text x="61" y="114" text-anchor="start" font-family="Georgia, serif" font-size="49" font-weight="400" fill="#292D28">Response latency</text>
+<text x="64" y="148" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#5C5C52">19 API-backed cases · End-to-end time per benchmark case</text>
+<line x1="64" y1="185" x2="95" y2="185" stroke="#984E39" stroke-width="2"/>
+<text x="104" y="191" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">Mean 7.62 s</text>
+<line x1="271" y1="185" x2="302" y2="185" stroke="#535A52" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="311" y="191" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">Median 8.15 s</text>
+<line x1="238.0" y1="218" x2="238.0" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="238.0" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">0</text>
+<line x1="340.25" y1="218" x2="340.25" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="340.25" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">2</text>
+<line x1="442.5" y1="218" x2="442.5" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="442.5" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">4</text>
+<line x1="544.75" y1="218" x2="544.75" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="544.75" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">6</text>
+<line x1="647.0" y1="218" x2="647.0" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="647.0" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">8</text>
+<line x1="749.25" y1="218" x2="749.25" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="749.25" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">10</text>
+<line x1="851.5" y1="218" x2="851.5" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="851.5" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">12</text>
+<line x1="953.75" y1="218" x2="953.75" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="953.75" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">14</text>
+<line x1="1056.0" y1="218" x2="1056.0" y2="520" stroke="#D8D0C0" stroke-width="1"/>
+<text x="1056.0" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">16</text>
+<line x1="238" y1="269" x2="1056" y2="269" stroke="#E4DBCB" stroke-width="1"/>
+<text x="64" y="265" text-anchor="start" font-family="Georgia, serif" font-size="25" font-weight="400" fill="#292D28">Discover</text>
+<text x="65" y="291" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">9 cases</text>
+<line x1="238" y1="369" x2="1056" y2="369" stroke="#E4DBCB" stroke-width="1"/>
+<text x="64" y="365" text-anchor="start" font-family="Georgia, serif" font-size="25" font-weight="400" fill="#292D28">Create</text>
+<text x="65" y="391" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">5 cases</text>
+<line x1="238" y1="469" x2="1056" y2="469" stroke="#E4DBCB" stroke-width="1"/>
+<text x="64" y="465" text-anchor="start" font-family="Georgia, serif" font-size="25" font-weight="400" fill="#292D28">Transform</text>
+<text x="65" y="491" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#5C5C52">5 cases</text>
+<line x1="627.521375" y1="218" x2="627.521375" y2="520" stroke="#984E39" stroke-width="1.5"/>
+<line x1="654.50515" y1="218" x2="654.50515" y2="520" stroke="#535A52" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="341.574" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 20: 2.0259 seconds</title></circle>
+<rect x="349.574" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="350.5741375" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">20</text>
+<circle cx="374.371" cy="269.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 18: 2.6674 seconds</title></circle>
+<rect x="382.371" y="260.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="383.370825" y="274" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">18</text>
+<circle cx="400.644" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 14: 3.1813 seconds</title></circle>
+<rect x="408.644" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="409.6439625" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">14</text>
+<circle cx="451.360" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 15: 4.1733 seconds</title></circle>
+<rect x="459.360" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="460.35996250000005" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">15</text>
+<circle cx="547.731" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 01: 6.0583 seconds</title></circle>
+<rect x="555.731" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="556.7305875" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">01</text>
+<circle cx="634.848" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 04: 7.7623 seconds</title></circle>
+<rect x="642.848" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="643.8475874999999" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">04</text>
+<circle cx="641.085" cy="269.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 03: 7.8843 seconds</title></circle>
+<rect x="649.085" y="260.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="650.0848375" y="274" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">03</text>
+<circle cx="654.505" cy="293.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 02: 8.1468 seconds</title></circle>
+<rect x="662.505" y="284.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="663.50515" y="298" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">02</text>
+<circle cx="696.387" cy="245.000" r="6" fill="#58715D" stroke="#F8F4EB"><title>Case 05: 8.9660 seconds</title></circle>
+<rect x="704.387" y="236.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="705.3867499999999" y="250" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">05</text>
+<circle cx="413.763" cy="345.000" r="6" fill="#984E39" stroke="#F8F4EB"><title>Case 19: 3.4379 seconds</title></circle>
+<rect x="421.763" y="336.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="422.7626375" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">19</text>
+<circle cx="659.705" cy="345.000" r="6" fill="#984E39" stroke="#F8F4EB"><title>Case 07: 8.2485 seconds</title></circle>
+<rect x="667.705" y="336.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="668.7045625000001" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">07</text>
+<circle cx="665.620" cy="369.000" r="6" fill="#984E39" stroke="#F8F4EB"><title>Case 09: 8.3642 seconds</title></circle>
+<rect x="673.620" y="360.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="674.619725" y="374" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">09</text>
+<circle cx="775.508" cy="345.000" r="6" fill="#984E39" stroke="#F8F4EB"><title>Case 06: 10.5136 seconds</title></circle>
+<rect x="783.508" y="336.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="784.5078" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">06</text>
+<circle cx="961.700" cy="345.000" r="6" fill="#984E39" stroke="#F8F4EB"><title>Case 08: 14.1555 seconds</title></circle>
+<rect x="969.700" y="336.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="970.6999375" y="350" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">08</text>
+<circle cx="367.229" cy="445.000" r="6" fill="#535A52" stroke="#F8F4EB"><title>Case 17: 2.5277 seconds</title></circle>
+<rect x="375.229" y="436.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="376.2286625" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">17</text>
+<circle cx="718.585" cy="445.000" r="6" fill="#535A52" stroke="#F8F4EB"><title>Case 11: 9.4002 seconds</title></circle>
+<rect x="726.585" y="436.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="727.585225" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">11</text>
+<circle cx="783.079" cy="445.000" r="6" fill="#535A52" stroke="#F8F4EB"><title>Case 12: 10.6617 seconds</title></circle>
+<rect x="791.079" y="436.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="792.0794125" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">12</text>
+<circle cx="888.453" cy="445.000" r="6" fill="#535A52" stroke="#F8F4EB"><title>Case 10: 12.7228 seconds</title></circle>
+<rect x="896.453" y="436.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="897.4531499999999" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">10</text>
+<circle cx="946.792" cy="445.000" r="6" fill="#535A52" stroke="#F8F4EB"><title>Case 13: 13.8639 seconds</title></circle>
+<rect x="954.792" y="436.000" width="18.000" height="15.000" fill="#F8F4EB"/>
+<text x="955.7918874999999" y="450" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#292D28">13</text>
+<text x="647.0" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#5C5C52">Seconds</text>
+<line x1="64" y1="593" x2="1056" y2="593" stroke="#D8D0C0" stroke-width="1"/>
+<text x="64" y="617" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#5C5C52">Each dot is labeled by case ID. Case 16 found no matches locally and is excluded.</text>
+</svg>

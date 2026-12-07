@@ -1,0 +1,7 @@
+streamlit>=1.52,<2
+plotly>=5.20,<7
+pandas>=2,<3
+scikit-learn>=1.4,<2
+openai>=1.50,<3
+python-dotenv>=1.2,<2
+flask>=3,<4

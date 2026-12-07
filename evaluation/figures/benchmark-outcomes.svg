@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="468" viewBox="0 0 1120 468" role="img" aria-labelledby="title description">
+<title id="title">Benchmark outcomes</title><desc id="description">13 successful generation; 2 insufficient evidence; 1 no match; 4 appropriate refusal. All 20 of 20 outcomes matched expected statuses.</desc>
+<rect width="1120" height="468" fill="#F8F4EB"/>
+<text x="64" y="51" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#984E39">THE VISITOR ARCHIVE  /  FORMAL EVALUATION</text>
+<text x="61" y="114" text-anchor="start" font-family="Georgia, serif" font-size="49" font-weight="400" fill="#292D28">Benchmark outcomes</text>
+<text x="64" y="148" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#5C5C52">Recorded statuses from the revised benchmark · Gemini 3.6 Flash</text>
+<text x="64" y="216" text-anchor="start" font-family="Georgia, serif" font-size="39" font-weight="400" fill="#292D28">20 of 20</text>
+<text x="226" y="214" text-anchor="start" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#5C5C52">matched their expected status</text>
+<rect x="64.000" y="246.000" width="644.800" height="64.000" fill="#58715D"/>
+<text x="386.4" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">13</text>
+<rect x="708.800" y="246.000" width="99.200" height="64.000" fill="#984E39"/>
+<text x="758.4" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">2</text>
+<rect x="808.000" y="246.000" width="49.600" height="64.000" fill="#DAC7A1"/>
+<text x="832.8" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#292D28">1</text>
+<rect x="857.600" y="246.000" width="198.400" height="64.000" fill="#535A52"/>
+<text x="956.8000000000001" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">4</text>
+<rect x="64.000" y="347.000" width="13.000" height="13.000" fill="#58715D"/>
+<text x="87" y="360" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">Successful generation (13)</text>
+<rect x="312.000" y="347.000" width="13.000" height="13.000" fill="#984E39"/>
+<text x="335" y="360" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">Insufficient evidence (2)</text>
+<rect x="560.000" y="347.000" width="13.000" height="13.000" fill="#DAC7A1"/>
+<text x="583" y="360" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">No match (1)</text>
+<rect x="808.000" y="347.000" width="13.000" height="13.000" fill="#535A52"/>
+<text x="831" y="360" text-anchor="start" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#292D28">Appropriate refusal (4)</text>
+<line x1="64" y1="410" x2="1056" y2="410" stroke="#D8D0C0" stroke-width="1"/>
+<text x="64" y="434" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#5C5C52">A correct abstention or refusal can match the expected status.</text>
+</svg>
