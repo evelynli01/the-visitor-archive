@@ -266,8 +266,8 @@ def chart(figure, **kwargs):
     st.plotly_chart(figure, **CHART_WIDTH, **kwargs)
 
 
-def review_card(review, cited=False, *, show_museum=False):
-    with st.container(border=True):
+def review_card(review, cited=False, *, show_museum=False, bordered=True):
+    with st.container(border=True) if bordered else nullcontext():
         if show_museum:
             st.markdown(f"**{review['museum']}**")
         if cited:
@@ -416,7 +416,7 @@ def supporting_reviews(review_lookup, evidence_ids):
             if review_id in review_lookup]
 
 
-def render_supporting_reviews(review_lookup, evidence_ids, *, expandable=True):
+def render_supporting_reviews(review_lookup, evidence_ids, *, expandable=True, bordered=True):
     reviews = supporting_reviews(review_lookup, evidence_ids)
     label = f'View supporting reviews · {len(reviews)}' if reviews else 'View supporting reviews'
     with st.expander(label) if expandable else nullcontext():
@@ -424,8 +424,10 @@ def render_supporting_reviews(review_lookup, evidence_ids, *, expandable=True):
             st.markdown('**Supporting visitor reviews**')
         if not reviews:
             st.caption('There are no directly cited reviews for this proposal.')
-        for review in reviews:
-            review_card(review, show_museum=True)
+        for index, review in enumerate(reviews):
+            if index and not bordered:
+                st.divider()
+            review_card(review, show_museum=True, bordered=bordered)
 
 
 def clean_hypothesis(text):
@@ -440,11 +442,13 @@ def render_opportunities(result, review_lookup):
         return
     st.caption('Validate these design hypotheses with visitors and staff before implementation.')
     for index, item in enumerate(recommendations):
-        with illustrated_result_card(f'concept-card-discover-{index}', index):
+        main, details = illustrated_result_card(f'concept-card-discover-{index}', index)
+        with main:
             st.caption(f'Design hypothesis {index + 1:02d}')
             st.subheader(clean_hypothesis(item['title']), anchor=False)
             st.write(clean_hypothesis(item['action']))
-            render_supporting_reviews(review_lookup, item['evidence_ids'])
+        with details:
+            render_supporting_reviews(review_lookup, item['evidence_ids'], bordered=False)
 
 
 def initialize_studio_state():
@@ -517,22 +521,27 @@ JOURNEY_ICONS = (
 def illustrated_result_card(key, index):
     artwork = concept_illustration(index)
     st.html(f'<style>.st-key-{key} {{ --concept-art: url("data:image/svg+xml;base64,{artwork}"); }}</style>')
-    return st.container(key=key, border=True)
+    with st.container(key=key, border=True):
+        main = st.container(key=f'result-card-main-{key}')
+        details = st.container(key=f'result-card-details-{key}')
+    return main, details
 
 
 def render_concept_cards(design, review_lookup):
     with st.container(key='concept-stack'):
         for index, item in enumerate(design):
-            with illustrated_result_card(f'concept-card-{index}', index):
+            main, details = illustrated_result_card(f'concept-card-{index}', index)
+            with main:
                 st.subheader(item['name'], anchor=False)
                 st.write(item['description'])
                 st.markdown('**Key design features**')
                 for feature in item['features']:
                     st.write(f'• {feature}')
+            with details:
                 with st.expander('Explore concept'):
                     st.markdown(f"**Intended experience**  \n{item['visitor_experience']}")
                     render_design_basis(item)
-                    render_supporting_reviews(review_lookup, item['evidence_ids'], expandable=False)
+                    render_supporting_reviews(review_lookup, item['evidence_ids'], expandable=False, bordered=False)
 
 
 def select_journey_stage(index):
@@ -713,11 +722,7 @@ def render_attempt(attempt, activity):
     evidence_count = f"{result['retrieved_count']:,} reviews supplied for analysis · {result['filtered_count']:,} eligible reviews"
     if activity == 'understand':
         with st.container(key='insight-summary', border=True):
-            artwork = b64encode((STATIC_DIR / 'studio-understand.svg').read_bytes()).decode('ascii')
-            st.html(f'''<div class="concept-heading">
-                <h3>What visitors shared</h3>
-                <img class="concept-illustration" src="data:image/svg+xml;base64,{artwork}" alt="">
-            </div>''')
+            st.html('<h3>What visitors shared</h3>')
             st.write(result['summary'])
             st.caption(evidence_count)
         render_opportunities(result, review_lookup)
